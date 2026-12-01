@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : down_counter
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 13:54:44 2026
+****************************************
+
+Number of ports:                            8
+Number of nets:                            17
+Number of cells:                           13
+Number of combinational cells:              9
+Number of sequential cells:                 4
+Number of macros/black boxes:               0
+Number of buf/inv:                          3
+Number of references:                      10
+
+Combinational area:                      2.71
+Buf/Inv area:                            0.53
+Noncombinational area:                   5.15
+Macro/Black Box area:                    0.00
+
+Total cell area:                         7.86
+1
